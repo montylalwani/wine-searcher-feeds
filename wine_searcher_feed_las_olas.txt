@@ -143,7 +143,7 @@ DONCARLOSBELICOSO|DON CARLOS BELICOSO|DON CARLOS BELICOSO||750ml|16.99|0|https:/
 085246501566|MAKERS MARK 101 PROOF|MAKERS MARK 101 PROOF||750ml|42.97|0|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 089540520155|MALIBU BLACK 70 PROOF PET 1.75L|MALIBU BLACK 70 PROOF PET 1.75L||750ml|25.99|-3|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 89540535555|MALIBU WATERMELON 750ML|MALIBU WATERMELON 750ML||750ml|16.99|8|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
-86024007997|MARGARITAVILLE  GOLD TEQ 50ML|MARGARITAVILLE  GOLD TEQ 50ML||750ml|1.49|43|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||https://res.cloudinary.com/lightspeed-retail/image/upload/
+86024007997|MARGARITAVILLE  GOLD TEQ 50ML|MARGARITAVILLE  GOLD TEQ 50ML||750ml|1.49|42|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||https://res.cloudinary.com/lightspeed-retail/image/upload/
 039383010825|MARTI DORADO RON 750ML|MARTI DORADO RON 750ML||750ml|22.99|5|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 011034981159|MARTINI & ROSSI FIERO 750ML|MARTINI & ROSSI FIERO 750ML||750ml|17.99|0|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 080660130255|MEUKOW BLACK COGNAC 90|MEUKOW BLACK COGNAC 90||750ml|31.98|0|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
@@ -749,7 +749,7 @@ EVENT|RUM TASTING|RUM TASTING||750ml|10|0|https://oceansliquor.com/shop/|1|Ex. t
 081240049905|CLASE AZUL ULTRA 750ML|CLASE AZUL ULTRA 750ML||750ml|1999.99|0|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 042572057150|CLAUSTHALER ORIGINAL 6PK NON-ALCOHOLIC BEER|CLAUSTHALER ORIGINAL 6PK NON-ALCOHOLIC BEER||750ml|9.99|0|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 684746400074|CLUBTAIL SEX ON THE BEACH 16OZ CAN|CLUBTAIL SEX ON THE BEACH 16OZ CAN||750ml|2.99|10|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||https://res.cloudinary.com/lightspeed-retail/image/upload/
-684746400067|CLUBTAILS BAHAMA MAMA 16OZ CAN|CLUBTAILS BAHAMA MAMA 16OZ CAN||750ml|2.99|18|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
+684746400067|CLUBTAILS BAHAMA MAMA 16OZ CAN|CLUBTAILS BAHAMA MAMA 16OZ CAN||750ml|2.99|17|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 684746400210|CLUBTAILS SUNNY MARGARITA 16OZ|CLUBTAILS SUNNY MARGARITA 16OZ||750ml|2.99|-2|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||https://res.cloudinary.com/lightspeed-retail/image/upload/
 089016016632|CLYDE MAYS RES WHISKEY 750ML|CLYDE MAYS RES WHISKEY 750ML||750ml|49.99|0|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 862931000098|COCO COCKTAIL 8PK|COCO COCKTAIL 8PK||750ml|19.99|0|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
@@ -1596,7 +1596,7 @@ LONGMORN|LONGMORN 16YR. 750ML 96 PROOF|LONGMORN 16YR. 750ML 96 PROOF||750ml|134.
 011034420054|MARTINI & ROSSI EXTRA DRY 750ML|MARTINI & ROSSI EXTRA DRY 750ML||750ml|14.99|11|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||https://res.cloudinary.com/lightspeed-retail/image/upload/
 011034420047|MARTINI & ROSSI EXTRA DRY 1L|MARTINI & ROSSI EXTRA DRY 1L||750ml|12.99|2|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 011034410055|MARTINI VERMOUTH ROSSO 750ML|MARTINI VERMOUTH ROSSO 750ML||750ml|14.99|14|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||https://res.cloudinary.com/lightspeed-retail/image/upload/
-011034430053|MARTINI & ROSSI VERMOUTH BIANCO 750ML|MARTINI & ROSSI VERMOUTH BIANCO 750ML||750ml|8.99|1|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
+011034430053|MARTINI & ROSSI VERMOUTH BIANCO 750ML|MARTINI & ROSSI VERMOUTH BIANCO 750ML||750ml|8.99|0|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 011034420078|MARTINI & ROSSI VERMOUTH DRY 375ML|MARTINI & ROSSI VERMOUTH DRY 375ML||750ml|7.99|15|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 011034410079|MARTINI & ROSSI  VERMOUTH SWEET 375ML|MARTINI & ROSSI  VERMOUTH SWEET 375ML||750ml|7.99|5|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 721059002271|MASTER''S KEEP 17YR|MASTER''S KEEP 17YR||750ml|239.99|0|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
@@ -2286,7 +2286,7 @@ PRISONPALS|PRISION PALS FRUIT PARTY 16OZ|PRISION PALS FRUIT PARTY 16OZ||750ml|7.
 635985000044|WHITE CLAW SURGE CRANBERRY 19.2oz CAN|WHITE CLAW SURGE CRANBERRY 19.2oz CAN||750ml|2.99|24|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 635985800804|WHITE CLAW SURGE 12 PACK|WHITE CLAW SURGE 12 PACK||750ml|25.99|0|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 635985548904|WHITE CLAW VARIETY  #1 12 PACK 12OZ CANS|WHITE CLAW VARIETY  #1 12 PACK 12OZ CANS||750ml|19.99|8|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||https://res.cloudinary.com/lightspeed-retail/image/upload/
-635985800064|WHITE CLAW VARIETY #2 12 PK 12 PACK 12OZ CAN|WHITE CLAW VARIETY #2 12 PK 12 PACK 12OZ CAN||750ml|19.99|14|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||https://res.cloudinary.com/lightspeed-retail/image/upload/
+635985800064|WHITE CLAW VARIETY #2 12 PK 12 PACK 12OZ CAN|WHITE CLAW VARIETY #2 12 PK 12 PACK 12OZ CAN||750ml|19.99|13|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||https://res.cloudinary.com/lightspeed-retail/image/upload/
 635985800262|WHITE CLAW VARIETY PACK #3 12 PACK 12OZ CAN|WHITE CLAW VARIETY PACK #3 12 PACK 12OZ CAN||750ml|19.99|9|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||https://res.cloudinary.com/lightspeed-retail/image/upload/
 635985800347|WHITE CLAW WATERMELON 6PK 12OZ CANS|WHITE CLAW WATERMELON 6PK 12OZ CANS||750ml|12.99|8|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 635985800361|WHITE CLAW WATERMELON 12 PACK 12OZ.|WHITE CLAW WATERMELON 12 PACK 12OZ.||750ml|20.99|0|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
@@ -3315,7 +3315,7 @@ WILLETT 10|WILLETT FAMILY ESTATE BOTTLED SINGLE - BARREL 10YR 750ML CWS|WILLETT 
 210000009039|CIROC HONEY MELON 750ml|CIROC HONEY MELON 750ml||750ml|28.99|2|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 210000009041|BAILEYS CREAM LIQUEUR ESPRESSO 34 750ML|BAILEYS CREAM LIQUEUR ESPRESSO 34 750ML||750ml|28.99|3|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 210000009042|HIGH WEST DOUBLE RYE 1.75L|HIGH WEST DOUBLE RYE 1.75L||750ml|64.99|0|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
-210000009043|HIGH WEST BOURBON 92 1.75L|HIGH WEST BOURBON 92 1.75L||750ml|61.99|3|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
+210000009043|HIGH WEST BOURBON 92 1.75L|HIGH WEST BOURBON 92 1.75L||750ml|61.99|2|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 210000009044|HIGH WEST RENDEZVOUS RYE 750ML|HIGH WEST RENDEZVOUS RYE 750ML||750ml|89.99|2|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 210000009048|CIROC PASSION FRUIT VODKA 1.75ML|CIROC PASSION FRUIT VODKA 1.75ML||750ml|54.99|5|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
 210000009049|White Claw Lemon 12oz|White Claw Lemon 12oz||750ml|1.99|0|https://oceansliquor.com/shop/|1|Ex. tax|retail|1-3 business days||
